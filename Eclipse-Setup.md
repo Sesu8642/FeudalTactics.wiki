@@ -3,11 +3,11 @@
 1. (optional) I suggest creating a new workspace for this
 
 1. Configure your JDK; I suggest using Java 8
-    1. Window &#8594; Preferences &#8594; Java &#8594; Installed JREs &#8594; Add... &#8594; Standard VM &#8594; Next &#8594; Set the JRE home &#8594; Finish &#8594; Activate the newly added JDK &#8594; Apply and Close
+    1. Window &#8594; Preferences &#8594; Gradle &#8594; Set the Java home &#8594; Apply and Close
 
 1. Import projects: File &#8594; Import... &#8594; Gradle &#8594; Existing Gradle Project &#8594; Next> &#8594; Next> &#8594; Browse... &#8594; Select the root of this repo &#8594; Finish
 
-1. Install Plugins
+1. Install plugins
    1. Help &#8594; Eclipse Marketplace... &#8594; Install the following: SpotBugs Eclipse plugin, Checkstyle Plug-in, SonarLint &#8594; restart
 
 1. Configure Checkstyle
@@ -19,3 +19,6 @@
     1. Window &#8594; Preferences &#8594; Java &#8594; Code Templates &#8594; Code &#8594; New Java files &#8594; Edit...
     1. insert the following in the beginning `// SPDX-License-Identifier: GPL-3.0-or-later`, followed by an empty line
     1. OK &#8594; Apply and Close
+
+1. Import run configurations
+    1. File &#8594; Import &#8594; Run/Debug &#8594; Launch Configurations &#8594; Next > &#8594; Browse &#8594; Select the run_configs directory &#8594; Tick the configs you want to import &#8594; Finish
