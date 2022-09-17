@@ -7,6 +7,9 @@
 
 1. Import projects: File &#8594; Import... &#8594; Gradle &#8594; Existing Gradle Project &#8594; Next> &#8594; Next> &#8594; Browse... &#8594; Select the root of this repo &#8594; Finish
 
+1. Enable annotation processing (for Eclipse to recognize the generated Dagger classes)
+    1. Right-click the core project &#8594; Properties &#8594; Java Compiler &#8594; Annotation Processing &#8594; enable it
+
 1. Install plugins
    1. Help &#8594; Eclipse Marketplace... &#8594; Install the following: SpotBugs Eclipse plugin, Checkstyle Plug-in, SonarLint &#8594; restart
 
