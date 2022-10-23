@@ -7,10 +7,6 @@
 
 1. Import projects: File &#8594; Import... &#8594; Gradle &#8594; Existing Gradle Project &#8594; Next> &#8594; Next> &#8594; Browse... &#8594; Select the root of this repo &#8594; Finish
 
-1. Fix DaggerFeudalTacticsComponent not being recognized
-    1. Right-click the "Feudal Tactics-core" project &#8594; Properties &#8594; Java Build Path &#8594; Add JARs... &#8594; Feudal Tachtics-core/build/libs/core*.jar
-    1. This is more like a hack
-
 1. Install plugins
    1. Help &#8594; Eclipse Marketplace... &#8594; Install the following: SpotBugs Eclipse plugin, Checkstyle Plug-in, SonarLint &#8594; restart
 
