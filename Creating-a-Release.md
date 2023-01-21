@@ -1,0 +1,15 @@
+0. recommended: update the JRE version in build_release.sh 
+1. make sure all the information in the repository is complete up-to date
+   1. tutorial
+   1. screenshots & graphics
+1. write a changelog for the new version
+1. bump the version
+   1. version name in build.gradle
+   1. versionCode and versionName in android/build.gradle
+1. place the signing information in the signing directory (see signing/note.txt for instructions)
+1. run build_release.sh
+   1. the release artifacts land in the release directory
+1. do a basic check that all binaries at least start
+1. upload the release artifacts to GitHub, Google Play, Itch.io
+1. if changed, update the screenshots and graphics in the stores
+1. check whether the F-Droid completes successfully
