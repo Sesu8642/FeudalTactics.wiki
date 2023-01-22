@@ -10,6 +10,7 @@
 1. run build_release.sh
    1. the release artifacts land in the release directory
 1. do a basic check that all binaries at least start
-1. upload the release artifacts to GitHub, Google Play, Itch.io
+1. upload the release artifacts to GitHub and Google Play
+1. Verify that the download links at Itch.io work
 1. if changed, update the screenshots and graphics in the stores
 1. check whether the F-Droid completes successfully
