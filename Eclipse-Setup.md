@@ -2,7 +2,7 @@
 
 1. (optional) I suggest creating a new workspace for this
 
-1. Configure your JDK; I suggest using Java 8
+1. Configure your JDK >=11 (I suggest using Java 17)
     1. Window &#8594; Preferences &#8594; Gradle &#8594; Set the Java home &#8594; Apply and Close
 
 1. Import projects: File &#8594; Import... &#8594; Gradle &#8594; Existing Gradle Project &#8594; Next> &#8594; Next> &#8594; Browse... &#8594; Select the root of this repo &#8594; Finish
