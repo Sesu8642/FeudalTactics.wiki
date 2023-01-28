@@ -2,7 +2,7 @@
 
 1. Install JDK
 ```
-sudo apt install openjdk-8-jdk
+sudo apt install openjdk-17-jdk
 ```
 
 2. Clone this repository
