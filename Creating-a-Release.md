@@ -2,6 +2,7 @@
 1. make sure all the information in the repository is complete up-to date
    1. tutorial
    1. screenshots & graphics
+   1. license information
 1. write a changelog for the new version
 1. bump the version
    1. version name in build.gradle
