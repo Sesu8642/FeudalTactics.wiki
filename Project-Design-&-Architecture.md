@@ -46,6 +46,11 @@ There are only a handful of automated tests in this project. One reason for this
     - whenever I want to write a generic helper class, Guava already has it most of the times
     - provides the event bus component
 - **JUnit and Mockito** for unit tests
+- **JUL** is used via **SLF4J** for logging
+    - the libGDX logging is too basic
+    - Logback doesn't work on Android
+    - JUL works on Desktop and Android but I don't like the API (hence SLF4J)
+    - JUL has a MemoryHandler that can be used for data collection in crash situations
 
 # Java Version
 The project uses Java 8 because it is the [latest version libGDX supports for all platforms](https://libgdx.com/wiki/articles/java-development-kit-selection).
