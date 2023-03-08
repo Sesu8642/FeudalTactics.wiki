@@ -7,6 +7,7 @@
 1. bump the version
    1. version name in build.gradle
    1. versionCode and versionName in android/build.gradle
+1. add release info to appstream/de.sesu8642.feudaltactics.appdata.xml
 1. Make sure to push all the changes
 1. place the signing information in the signing directory (see signing/note.txt for instructions)
 1. run build_release.sh
