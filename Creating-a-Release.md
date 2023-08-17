@@ -15,5 +15,6 @@
 1. do a basic check that all binaries at least start
 1. upload the release artifacts to GitHub and Google Play
 1. Verify that the download links at Itch.io work
+1. publish the changelog on Itch.io
 1. if changed, update the screenshots and graphics in the stores
 1. check whether the F-Droid completes successfully
