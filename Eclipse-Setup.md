@@ -16,7 +16,7 @@
 1. Configure save actions
     1. Window &#8594; Preferences &#8594; Java &#8594; Editor &#8594; Save Actions &#8594; enable all &#8594; Apply and Close
 1. Configure license header for new files
-    1. Window &#8594; Preferences &#8594; Java &#8594; Code Templates &#8594; Code &#8594; New Java files &#8594; Edit...
+    1. Window &#8594; Preferences &#8594; Java &#8594; Code Styles &#8594; Code Templates &#8594; Code &#8594; New Java files &#8594; Edit...
     1. insert the following in the beginning `// SPDX-License-Identifier: GPL-3.0-or-later`, followed by an empty line
     1. OK &#8594; Apply and Close
 
