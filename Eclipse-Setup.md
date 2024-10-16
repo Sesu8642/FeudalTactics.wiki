@@ -2,8 +2,8 @@
 
 1. (optional) I suggest creating a new workspace for this
 
-1. Configure your JDK >=11 (I suggest using Java 17)
-    1. Window &#8594; Preferences &#8594; Gradle &#8594; Set the Java home &#8594; Apply and Close
+1. Configure your JDK 17
+    1. Window &#8594; Preferences &#8594; Gradle &#8594; Set the Java home (e.g. /usr/lib/jvm/java-17-openjdk-amd64) &#8594; Apply and Close
 
 1. Import projects: File &#8594; Import... &#8594; Gradle &#8594; Existing Gradle Project &#8594; Next> &#8594; Next> &#8594; Browse... &#8594; Select the root of this repo &#8594; Finish
 
@@ -11,7 +11,7 @@
    1. Help &#8594; Eclipse Marketplace... &#8594; Install the following: SpotBugs Eclipse plugin, Checkstyle Plug-in, SonarLint &#8594; restart
 
 1. Configure Checkstyle
-    1. Right-click the "Feudal Tactics-core" project &#8594; Properties --> Check "Checkstyle active for this project" &#8594; also make sure the local configuration included in the repo is used
+    1. Right-click the "Feudal Tactics-core" project &#8594; Properties &#8594; Checkstyle &#8594; Check "Checkstyle active for this project" &#8594; also make sure the local configuration included in the repo is used
 
 1. Configure save actions
     1. Window &#8594; Preferences &#8594; Java &#8594; Editor &#8594; Save Actions &#8594; enable all &#8594; Apply and Close
