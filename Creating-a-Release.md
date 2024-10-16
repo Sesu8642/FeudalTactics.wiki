@@ -1,4 +1,4 @@
-0. recommended: update the JRE version in build_release.sh 
+0. recommended: update the JRE version in lwjgl3/build.gradle 
 1. make sure all the information in the repository is complete up-to date
    1. tutorial
    1. screenshots & graphics
@@ -13,6 +13,7 @@
 1. run build_release.sh
    1. the release artifacts land in the release directory
 1. do a basic check that all binaries at least start
+1. tag the release
 1. upload the release artifacts to GitHub and Google Play
 1. Verify that the download links at Itch.io work
 1. publish the changelog on Itch.io
