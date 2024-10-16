@@ -1,8 +1,8 @@
 ## Building the project - Steps for Ubuntu 22.04
 
-1. Install JDK
+1. Install JDK and Git
 ```
-sudo apt install openjdk-17-jdk
+sudo apt install openjdk-17-jdk git
 ```
 
 2. Clone this repository
@@ -15,9 +15,11 @@ git clone https://github.com/Sesu8642/FeudalTactics
     2. Download the zip file for your OS (here: Linux)
 ```
 mkdir Android
-unzip ./Downloads/commandlinetools-linux-8512546_latest.zip -d ./Android
+unzip ./Downloads/commandlinetools-linux-<version>_latest.zip -d ./Android
 cd FeudalTactics/
 echo 'sdk.dir=/path/to/Android/sdk' > local.properties
+// accept all licenses
+/path/to/Android/sdk/cmdline-tools/bin/sdkmanager --sdk_root=/path/to/Android/sdk --licenses
 ```
 
 4. Build
@@ -25,10 +27,10 @@ echo 'sdk.dir=/path/to/Android/sdk' > local.properties
 // Note: The first run can fail if you didn't install the Android SDK. Just try again and it should work.
 
 // run desktop version
-./gradlew desktop:run
+./gradlew lwjgl:run
 
-// build jar (lands in FeudalTactics/desktop/build/libs/)
-./gradlew desktop:dist
+// build jar (lands in FeudalTactics/lwjgl3/build/libs/)
+./gradlew lwjgl:dist
 
 // run Android version on device or emulator
 ./gradlew android:installDebug android:run
