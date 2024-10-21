@@ -5,7 +5,7 @@
    1. license information
 1. write a changelog for the new version
 1. bump the version
-   1. version name in build.gradle
+   1. projectVersion name in gradle.properties
    1. versionCode and versionName in android/build.gradle
 1. add release info to appstream/de.sesu8642.feudaltactics.appdata.xml
 1. Make sure to push all the changes
