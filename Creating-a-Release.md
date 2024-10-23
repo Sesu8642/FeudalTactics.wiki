@@ -18,4 +18,5 @@
 1. Verify that the download links at Itch.io work
 1. publish the changelog on Itch.io and Matrix
 1. if changed, update the screenshots and graphics in the stores
-1. check whether the F-Droid completes successfully
+1. merge the Update-Commit in the Flathub repo
+1. check whether the F-Droid build completes successfully
