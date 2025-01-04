@@ -4,15 +4,18 @@
 ```
 sudo apt install openjdk-17-jdk git
 ```
+1. If you have other Java installations on your system, make sure Gradle is using the newly installed one.
+    1. Option 1: set the system default: `update-alternatives --config java`
+    2. Option 2: set it only for Gradle, see [https://stackoverflow.com/questions/18487406/how-do-i-tell-gradle-to-use-specific-jdk-version](https://stackoverflow.com/questions/18487406/how-do-i-tell-gradle-to-use-specific-jdk-version)
 
-2. Clone this repository
+1. Clone this repository
 ```
 git clone https://github.com/Sesu8642/FeudalTactics
 ```
 
-3. OPTIONAL if you want to build the Android app: Download and install the Android SDK (Can alternatively be done using Android Studio)
+1. OPTIONAL if you want to build the Android app: Download and install the Android SDK (Can alternatively be done using Android Studio)
     1. Go to this page: https://developer.android.com/studio/index.html#command-tools
-    2. Download the zip file for your OS (here: Linux)
+    1. Download the zip file for your OS (here: Linux)
 ```
 mkdir Android
 unzip ./Downloads/commandlinetools-linux-<version>_latest.zip -d ./Android
@@ -22,7 +25,7 @@ echo 'sdk.dir=/path/to/Android/sdk' > local.properties
 /path/to/Android/sdk/cmdline-tools/bin/sdkmanager --sdk_root=/path/to/Android/sdk --licenses
 ```
 
-4. Build
+1. Build
 ```
 // Note: The first run can fail if you didn't install the Android SDK. Just try again and it should work.
 
